@@ -1,0 +1,1 @@
+ /media/hasnat/New\ Volume/Ostad\ Task/student_information_task/.dart_tool/flutter_build/da623c8ea62ca7c3701a851202cdac99/native_assets.json: 

@@ -1,0 +1,47 @@
+# Miscellaneous
+.DS_Store
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/doc/api/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+
+# Visual Studio Code
+.vscode/
+
+# Xcode
+.xcworkspace/
+build/
+DerivedData/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android
+*.jks
+*.keystore
+android/key.properties
+android/local.properties
+android/.gradle
+android/app/build
+
+# Web
+web/build
+
+# Generated Firebase options
+lib/firebase_options.dart
+
+# Windows
+/windows/flutter/ephemeral
+/windows/build
+/windows/runner/Debug/
+/windows/runner/Profile/
+/windows/runner/Release/
+.vs/
